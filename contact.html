@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - MangaVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo"><a href="index.html">MangaVerse</a></div>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="series.html">Séries</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <section class="contact-section" style="max-width: 600px; margin: 40px auto; padding: 20px;">
+    <h1>Contactez-nous</h1>
+    <p>Vous avez une question, une suggestion ou souhaitez signaler un problème ? Remplissez le formulaire ci-dessous.</p>
+
+    <form id="contact-form" action="#" method="post">
+      <div class="form-group" style="margin-bottom: 15px;">
+        <label for="name" style="display:block; margin-bottom:5px;">Nom complet *</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required style="width:100%; padding:8px; border-radius:4px; border:1px solid #2a2a35; background:#1c1c22; color:#fff;">
+      </div>
+
+      <div class="form-group" style="margin-bottom: 15px;">
+        <label for="email" style="display:block; margin-bottom:5px;">Adresse e-mail *</label>
+        <input type="email" id="email" name="email" placeholder="votre@email.com" required style="width:100%; padding:8px; border-radius:4px; border:1px solid #2a2a35; background:#1c1c22; color:#fff;">
+      </div>
+
+      <div class="form-group" style="margin-bottom: 15px;">
+        <label for="subject" style="display:block; margin-bottom:5px;">Sujet *</label>
+        <select id="subject" name="subject" required style="width:100%; padding:8px; border-radius:4px; border:1px solid #2a2a35; background:#1c1c22; color:#fff;">
+          <option value="">Choisissez un sujet</option>
+          <option value="bug">Signaler un bug</option>
+          <option value="suggestion">Suggérer une série</option>
+          <option value="traduction">Problème de traduction</option>
+          <option value="autre">Autre</option>
+        </select>
+      </div>
+
+      <div class="form-group" style="margin-bottom: 20px;">
+        <label for="message" style="display:block; margin-bottom:5px;">Message *</label>
+        <textarea id="message" name="message" rows="6" placeholder="..." required style="width:100%; padding:8px; border-radius:4px; border:1px solid #2a2a35; background:#1c1c22; color:#fff; resize: vertical;"></textarea>
+      </div>
+
+      <button type="submit" style="background:#e53935; color:white; border:none; padding:10px 20px; border-radius:4px; cursor:pointer; font-weight:600;">Envoyer le message</button>
+    </form>
+
+    <div id="form-success" style="display:none; background: #1b4332; border: 1px solid #2d6a4f; color: #d8f3dc; padding: 20px; border-radius: 6px; text-align: center; margin-top: 20px;">
+      <p style="margin: 0; font-size: 18px; font-weight: bold;">✓ Votre message a bien été envoyé !</p>
+      <p style="margin: 5px 0 0 0; font-size: 14px;">Nous vous répondrons sous 48h.</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
